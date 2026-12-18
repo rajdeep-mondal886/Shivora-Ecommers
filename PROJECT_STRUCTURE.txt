@@ -1,0 +1,27 @@
+Shivora React project
+
+The source has been reorganized into:
+src/
+  components/
+    Navbar.jsx
+    Sidebar.jsx
+    ProductCard.jsx
+    Footer.jsx
+  pages/
+    Login.jsx
+    Register.jsx
+    Dashboard.jsx
+    Products.jsx
+    Cart.jsx
+    Orders.jsx
+    Profile.jsx
+  context/
+    StoreContext.jsx
+  App.jsx
+  main.jsx
+
+No dependencies are bundled. In this project folder run:
+  npm install
+  npm run dev
+
+The existing styling, product data source, UI markup, and shopping behavior have been kept.
